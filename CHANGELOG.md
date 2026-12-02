@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## v4.2.1 - 2026-12-02
+
+- Update `blstrs_plus` and `bls12_381_plus` to `0.10.1`, which use
+  `elliptic-curve-tools` `0.4.0`.
+
 ## v4.2.0 - 2026-11-03
 
 - Update `blstrs_plus` and `bls12_381_plus` to `0.10.0`, which removes
